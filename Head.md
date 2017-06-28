@@ -1,9 +1,8 @@
 Algunas meta etiquetas, así como clases en body y html pueden ser añadidas mediante los arreglos en las variables $headers y $headers_static
 
-
 Incluye $headers en cada página
 
-`$headers = array(\<br>
+`$headers = array(
 	'html_class' 	=> 'page',
 	'body_class' 	=> 'home',
 	'title'		=> 'Home Pages',
