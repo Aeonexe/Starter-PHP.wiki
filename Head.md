@@ -3,7 +3,7 @@ Algunas meta etiquetas, así como clases en body y html pueden ser añadidas med
 
 Incluye $headers en cada página
 
-`$headers = array(<br>
+`$headers = array(\<br>\
 	'html_class' 	=> 'page',
 	'body_class' 	=> 'home',
 	'title'		=> 'Home Pages',
